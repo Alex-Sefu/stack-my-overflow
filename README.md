@@ -1,0 +1,1 @@
+"MY STACK OVERFLOW is a full-stack web application where developers from all over the world can ask and answer questions related to coding, and also uses an AI agent who can answer the questions and generate related tags. The app is using React for frontend, Node.js for backend , Supabase for database and Groq as generative AI." 
