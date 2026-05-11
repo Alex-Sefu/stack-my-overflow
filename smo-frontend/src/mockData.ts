@@ -1,0 +1,111 @@
+import type { Question } from './types';
+
+export const mockQuestions: Question[] = [
+  {
+    id: '1',
+    title: 'How do I center a div in CSS?',
+    description:
+      "I've been struggling with centering a div both horizontally and vertically. I've tried `margin: auto` but it only works horizontally. What's the modern way to do this?",
+    is_solved: true,
+    allow_ai_companion: true,
+    vote_count: 42,
+    created_at: '2026-05-01T10:00:00Z',
+    author: { id: 'u1', username: 'css_newbie' },
+    question_tags: [{ tag: { name: 'css' } }, { tag: { name: 'html' } }, { tag: { name: 'flexbox' } }],
+    answers: [
+      {
+        id: 'a1',
+        body: 'Use flexbox on the parent container:\n\n```css\n.parent {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n```\n\nThis centers the child both horizontally and vertically.',
+        question_id: '1',
+        author_id: 'u2',
+        vote_count: 38,
+        is_accepted: true,
+        is_ai_generated: false,
+        created_at: '2026-05-01T11:00:00Z',
+        author: { id: 'u2', username: 'css_wizard' },
+        comments: [
+          {
+            id: 'c1',
+            body: 'This worked perfectly, thank you!',
+            target_id: 'a1',
+            target_type: 'answer',
+            created_at: '2026-05-01T12:00:00Z',
+            author: { id: 'u1', username: 'css_newbie' },
+          },
+        ],
+      },
+      {
+        id: 'a2',
+        body: 'You can also use CSS Grid:\n\n```css\n.parent {\n  display: grid;\n  place-items: center;\n}\n```\n\nEven shorter than flexbox!',
+        question_id: '1',
+        author_id: 'u3',
+        vote_count: 15,
+        is_accepted: false,
+        is_ai_generated: false,
+        created_at: '2026-05-01T13:00:00Z',
+        author: { id: 'u3', username: 'grid_guru' },
+        comments: [],
+      },
+    ],
+    comments: [
+      {
+        id: 'c2',
+        body: 'Have you tried using position: absolute with transform?',
+        target_id: '1',
+        target_type: 'question',
+        created_at: '2026-05-01T10:30:00Z',
+        author: { id: 'u4', username: 'old_school_dev' },
+      },
+    ],
+  },
+  {
+    id: '2',
+    title: 'What is the difference between `let`, `const`, and `var` in JavaScript?',
+    description:
+      'I keep seeing all three used in different codebases. When should I use each one? Are there performance differences?',
+    is_solved: false,
+    allow_ai_companion: true,
+    vote_count: 17,
+    created_at: '2026-05-05T09:00:00Z',
+    author: { id: 'u5', username: 'js_learner' },
+    question_tags: [{ tag: { name: 'javascript' } }, { tag: { name: 'es6' } }],
+    answers: [
+      {
+        id: 'a3',
+        body: '`var` is function-scoped and hoisted. `let` and `const` are block-scoped. Use `const` by default, `let` when you need to reassign, and avoid `var` in modern code.',
+        question_id: '2',
+        author_id: 'u6',
+        vote_count: 12,
+        is_accepted: false,
+        is_ai_generated: true,
+        created_at: '2026-05-05T09:45:00Z',
+        author: null,
+        comments: [],
+      },
+    ],
+    comments: [],
+  },
+  {
+    id: '3',
+    title: 'How to handle async errors in React with useEffect?',
+    description:
+      'My `useEffect` has an async function inside it and errors are being swallowed silently. How do I properly catch and display errors from async operations?',
+    is_solved: false,
+    allow_ai_companion: false,
+    vote_count: 8,
+    created_at: '2026-05-10T14:00:00Z',
+    author: { id: 'u7', username: 'react_dev_99' },
+    question_tags: [{ tag: { name: 'react' } }, { tag: { name: 'typescript' } }, { tag: { name: 'async' } }],
+    answers: [],
+    comments: [
+      {
+        id: 'c3',
+        body: 'Can you share your current useEffect code?',
+        target_id: '3',
+        target_type: 'question',
+        created_at: '2026-05-10T14:20:00Z',
+        author: { id: 'u2', username: 'css_wizard' },
+      },
+    ],
+  },
+];
